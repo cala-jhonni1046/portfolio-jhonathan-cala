@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\ChatbotController;
 use App\Http\Controllers\ContactoController;
 use App\Http\Controllers\PortafolioController;
 use Illuminate\Support\Facades\Route;
@@ -16,3 +17,7 @@ Route::get('/experiencia', fn () => redirect()->to(route('inicio').'#experiencia
 
 Route::get('/contacto', fn () => redirect()->to(route('inicio').'#contacto'))->name('contacto');
 Route::post('/contacto', [ContactoController::class, 'store'])->name('contacto.store');
+
+Route::post('/chatbot/message', [ChatbotController::class, 'message'])
+    ->middleware('throttle:15,1')
+    ->name('chatbot.message');

@@ -11,7 +11,7 @@
            </p>
          </div>
 
-         <!-- Grid de 3 tarjetas de proyectos -->
+         <!-- Grid de 4 tarjetas de proyectos -->
          <div class="projects__grid" data-group>
 
            <!-- Proyecto 1: Sistema para una Veterinaria -->
@@ -65,26 +65,53 @@
              </div>
            </article>
 
-           <!-- Proyecto 3: Sistema de trazabilidad de frutas y verduras -->
+           <!-- Proyecto 3: Sistema de Trazabilidad de Medicamentos -->
            <article class="project-card reveal card-spotlight">
              <div class="project-card__image">
-               <a href="#" class="project-card__link" aria-label="Ver proyecto Sistema de trazabilidad de frutas y verduras">
-                 <img src="https://cienciasinlimites.org/wp-content/uploads/la-importancia-de-la-trazabilidad-de-los-alimentos_sjklzsm6.webp" alt="Frutas y verduras frescas para el sistema de trazabilidad" loading="lazy" width="600" height="400">
+               <a href="https://github.com/cala-jhonni1046/trazabilidad-medicamentos-blockchain-backend-v2" class="project-card__link" target="_blank" rel="noopener noreferrer" aria-label="Ver proyecto Sistema de Trazabilidad de Medicamentos">
+                 <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=800&q=80" alt="Medicamentos y tecnología blockchain para trazabilidad farmacéutica" loading="lazy" width="600" height="400">
                  <div class="project-card__overlay">
                    <span class="btn btn--small btn--primary">Ver proyecto</span>
                  </div>
                </a>
              </div>
              <div class="project-card__body">
-               <h3 class="project-card__title">Sistema de Trazabilidad de Frutas y Verduras</h3>
+               <h3 class="project-card__title">Sistema de Trazabilidad de Medicamentos</h3>
                <p class="project-card__description">
-                 Sistema para el seguimiento de frutas y verduras desde el origen hasta la distribución,
-                 desarrollado con Python y base de datos SQL para garantizar trazabilidad y calidad.
+                 Sistema de trazabilidad farmacéutica con tecnología blockchain para el control
+                 de la cadena de suministro, seguimiento de lotes y validación de autenticidad, con frontend desarrollado en Angular.
+               </p>
+               <!-- Tags de tecnologías utilizadas -->
+               <div class="project-card__tags">
+                 <span class="tag tag--java">Java</span>
+                 <span class="tag tag--spring">Spring Boot</span>
+                 <span class="tag tag--html">Angular</span>
+                 <span class="tag tag--mysql">Blockchain</span>
+               </div>
+             </div>
+           </article>
+
+           <!-- Proyecto 4: Asistente Personal y Automatización con Python -->
+           <article class="project-card reveal card-spotlight">
+             <div class="project-card__image">
+               <a href="https://github.com/cala-jhonni1046/automatizaci-n-con-Python.git" class="project-card__link" target="_blank" rel="noopener noreferrer" aria-label="Ver proyecto Asistente Personal con IA">
+                 <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80" alt="Interfaz de inteligencia artificial y automatización en Python" loading="lazy" width="600" height="400">
+                 <div class="project-card__overlay">
+                   <span class="btn btn--small btn--primary">Ver proyecto</span>
+                 </div>
+               </a>
+             </div>
+             <div class="project-card__body">
+               <h3 class="project-card__title">Asistente Personal con IA</h3>
+               <p class="project-card__description">
+                 Proyecto de automatización con Python y asistente personal inteligente para optimizar tareas repetitivas,
+                 ejecutar flujos automatizados y procesar consultas mediante integración con APIs de inteligencia artificial.
                </p>
                <!-- Tags de tecnologías utilizadas -->
                <div class="project-card__tags">
                  <span class="tag tag--css">Python</span>
-                 <span class="tag tag--mysql">SQL</span>
+                 <span class="tag tag--spring">IA</span>
+                 <span class="tag tag--mysql">Automatización</span>
                </div>
              </div>
            </article>

@@ -25,7 +25,7 @@
                </div>
                <div>
                  <h3 class="contact__label">Correo electrónico</h3>
-                 <a href="mailto:jonatan.cala@email.com" class="contact__value">jonatan.cala@email.com</a>
+                 <a href="mailto:calajhonni@gmail.com?subject=Contacto%20desde%20tu%20Portafolio" class="contact__value" aria-label="Enviar correo a calajhonni@gmail.com" title="calajhonni@gmail.com">calajhonni@gmail.com</a>
                </div>
              </div>
  
@@ -71,24 +71,45 @@
                        ✅ {{ session('success') }}
                      </div>
                   @endif
+                  @if($errors->any())
+                      <div class="mensaje-error" role="alert" style="margin-bottom: 20px; padding: 12px 16px; border-radius: 8px; background: rgba(239, 68, 68, 0.12); border: 1px solid rgba(239, 68, 68, 0.35); color: #fca5a5; font-size: 0.9rem;">
+                        <ul style="margin: 0; padding-left: 18px; list-style: disc;">
+                          @foreach($errors->all() as $error)
+                            <li>{{ $error }}</li>
+                          @endforeach
+                        </ul>
+                      </div>
+                  @endif
              <div class="form__group">
                <label for="nombre" class="form__label">Nombre</label>
-               <input type="text" id="nombre" name="nombre" class="form__input" placeholder="Tu nombre" required aria-required="true">
+               <input type="text" id="nombre" name="nombre" value="{{ old('nombre') }}" class="form__input" placeholder="Tu nombre" required aria-required="true">
+               @error('nombre')
+                 <span style="display: block; margin-top: 6px; font-size: 0.8rem; color: #f87171;">{{ $message }}</span>
+               @enderror
              </div>
              <!-- Campo: Correo electrónico -->
              <div class="form__group">
                <label for="email" class="form__label">Correo electrónico</label>
-               <input type="email" id="email" name="email" class="form__input" placeholder="tu@email.com" required aria-required="true">
+               <input type="email" id="email" name="email" value="{{ old('email') }}" class="form__input" placeholder="tu@email.com" required aria-required="true">
+               @error('email')
+                 <span style="display: block; margin-top: 6px; font-size: 0.8rem; color: #f87171;">{{ $message }}</span>
+               @enderror
              </div>
              <!-- Campo: Asunto -->
              <div class="form__group">
                <label for="asunto" class="form__label">Asunto</label>
-               <input type="text" id="asunto" name="asunto" class="form__input" placeholder="Asunto del mensaje" required aria-required="true">
+               <input type="text" id="asunto" name="asunto" value="{{ old('asunto') }}" class="form__input" placeholder="Asunto del mensaje" required aria-required="true">
+               @error('asunto')
+                 <span style="display: block; margin-top: 6px; font-size: 0.8rem; color: #f87171;">{{ $message }}</span>
+               @enderror
              </div>
              <!-- Campo: Mensaje (textarea) -->
              <div class="form__group">
                <label for="mensaje" class="form__label">Mensaje</label>
-               <textarea id="mensaje" name="mensaje" class="form__textarea" rows="5" placeholder="Escribe tu mensaje aquí..." required aria-required="true"></textarea>
+               <textarea id="mensaje" name="mensaje" class="form__textarea" rows="5" placeholder="Escribe tu mensaje aquí..." required aria-required="true">{{ old('mensaje') }}</textarea>
+               @error('mensaje')
+                 <span style="display: block; margin-top: 6px; font-size: 0.8rem; color: #f87171;">{{ $message }}</span>
+               @enderror
              </div>
              <!-- Botón de envío -->
              <button type="submit" class="btn btn--primary btn--full">
