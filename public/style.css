@@ -1834,8 +1834,8 @@ a.contact__value:hover {
 .chatbot__tooltip {
   position: absolute;
   right: calc(100% + 14px);
-  top: 50%;
-  transform: translateY(-50%) translateX(6px);
+  bottom: 13px;
+  transform: translateX(6px);
   white-space: nowrap;
   padding: 8px 13px;
   border-radius: var(--radius-sm);
@@ -1861,11 +1861,11 @@ a.contact__value:hover {
   border-left-color: rgba(56, 189, 248, 0.28);
 }
 
-.chatbot__toggle:hover .chatbot__tooltip,
-.chatbot__toggle:focus-visible .chatbot__tooltip {
+.chatbot__toggle:hover + .chatbot__tooltip,
+.chatbot__toggle:focus-visible + .chatbot__tooltip {
   opacity: 1;
   visibility: visible;
-  transform: translateY(-50%) translateX(0);
+  transform: translateX(0);
 }
 
 .chatbot.is-open .chatbot__tooltip,

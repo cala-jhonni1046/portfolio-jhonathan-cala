@@ -5,8 +5,6 @@
   <!-- Botón flotante para abrir/cerrar el asistente -->
   <button type="button" class="chatbot__toggle" id="chatbot-toggle" aria-label="Abrir asistente virtual con IA" aria-expanded="false" aria-controls="chatbot-window">
     <span class="chatbot__toggle-pulse" aria-hidden="true"></span>
-    <!-- Tooltip flotante al pasar el mouse -->
-    <span class="chatbot__tooltip" role="tooltip">¿Preguntas? Hablá con mi asistente IA</span>
     <!-- Badge discreto de estado IA online -->
     <span class="chatbot__badge" aria-hidden="true">
       <span class="chatbot__badge-dot"></span>IA
@@ -37,6 +35,8 @@
       <line x1="6" y1="6" x2="18" y2="18"/>
     </svg>
   </button>
+  <!-- Tooltip flotante al pasar el mouse -->
+  <span class="chatbot__tooltip" role="tooltip">¿Preguntas? Hablá con mi asistente IA</span>
 
   <!-- Ventana del chatbot -->
   <section class="chatbot__window" id="chatbot-window" role="dialog" aria-label="Asistente virtual de Jonatan Cala" aria-hidden="true">
