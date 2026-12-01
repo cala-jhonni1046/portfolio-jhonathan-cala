@@ -5,15 +5,34 @@
   <!-- Botón flotante para abrir/cerrar el asistente -->
   <button type="button" class="chatbot__toggle" id="chatbot-toggle" aria-label="Abrir asistente virtual con IA" aria-expanded="false" aria-controls="chatbot-window">
     <span class="chatbot__toggle-pulse" aria-hidden="true"></span>
-    <!-- Ícono de asistente IA -->
-    <svg class="chatbot__icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-      <path d="M8 10h.01"/>
-      <path d="M12 10h.01"/>
-      <path d="M16 10h.01"/>
+    <!-- Tooltip flotante al pasar el mouse -->
+    <span class="chatbot__tooltip" role="tooltip">¿Preguntas? Hablá con mi asistente IA</span>
+    <!-- Badge discreto de estado IA online -->
+    <span class="chatbot__badge" aria-hidden="true">
+      <span class="chatbot__badge-dot"></span>IA
+    </span>
+    <!-- Ícono SVG de robot asistente IA -->
+    <svg class="chatbot__icon-open chatbot__robot-svg" width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <!-- Antena -->
+      <line x1="12" y1="7" x2="12" y2="3.8" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="12" cy="2.8" r="1.5" fill="#ffffff" stroke="#0f172a" stroke-width="0.8"/>
+      <!-- Orejas laterales -->
+      <rect x="1.6" y="10.8" width="2.4" height="4.8" rx="1.2" fill="#0f172a"/>
+      <rect x="20" y="10.8" width="2.4" height="4.8" rx="1.2" fill="#0f172a"/>
+      <!-- Cabeza redondeada minimalista -->
+      <rect x="4" y="6.8" width="16" height="12.6" rx="4.8" fill="#0f172a" stroke="rgba(255,255,255,0.28)" stroke-width="0.9"/>
+      <!-- Visor interior -->
+      <rect x="6.2" y="9.4" width="11.6" height="7.4" rx="2.8" fill="#1e293b"/>
+      <!-- Ojos luminosos -->
+      <circle class="chatbot__robot-eye" cx="9.4" cy="12.6" r="1.45" fill="#38bdf8"/>
+      <circle class="chatbot__robot-eye" cx="14.6" cy="12.6" r="1.45" fill="#38bdf8"/>
+      <circle cx="9.85" cy="12.1" r="0.45" fill="#e0f2fe"/>
+      <circle cx="15.05" cy="12.1" r="0.45" fill="#e0f2fe"/>
+      <!-- Sonrisa amigable -->
+      <path d="M9.8 15.1c.65.65 1.4.95 2.2.95s1.55-.3 2.2-.95" stroke="#7dd3fc" stroke-width="1.25" stroke-linecap="round"/>
     </svg>
     <!-- Ícono de cerrar -->
-    <svg class="chatbot__icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <svg class="chatbot__icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <line x1="18" y1="6" x2="6" y2="18"/>
       <line x1="6" y1="6" x2="18" y2="18"/>
     </svg>
@@ -25,11 +44,18 @@
     <header class="chatbot__header">
       <div class="chatbot__header-info">
         <div class="chatbot__avatar" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2a4 4 0 0 1 4 4v2h2a2 2 0 0 1 2 2v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-8a2 2 0 0 1 2-2h2V6a4 4 0 0 1 4-4z"/>
-            <circle cx="9" cy="13" r="1"/>
-            <circle cx="15" cy="13" r="1"/>
-            <path d="M9 17h6"/>
+          <svg class="chatbot__robot-svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <line x1="12" y1="7" x2="12" y2="3.8" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="12" cy="2.8" r="1.5" fill="#ffffff" stroke="#0f172a" stroke-width="0.8"/>
+            <rect x="1.6" y="10.8" width="2.4" height="4.8" rx="1.2" fill="#0f172a"/>
+            <rect x="20" y="10.8" width="2.4" height="4.8" rx="1.2" fill="#0f172a"/>
+            <rect x="4" y="6.8" width="16" height="12.6" rx="4.8" fill="#0f172a" stroke="rgba(255,255,255,0.28)" stroke-width="0.9"/>
+            <rect x="6.2" y="9.4" width="11.6" height="7.4" rx="2.8" fill="#1e293b"/>
+            <circle cx="9.4" cy="12.6" r="1.45" fill="#38bdf8"/>
+            <circle cx="14.6" cy="12.6" r="1.45" fill="#38bdf8"/>
+            <circle cx="9.85" cy="12.1" r="0.45" fill="#e0f2fe"/>
+            <circle cx="15.05" cy="12.1" r="0.45" fill="#e0f2fe"/>
+            <path d="M9.8 15.1c.65.65 1.4.95 2.2.95s1.55-.3 2.2-.95" stroke="#7dd3fc" stroke-width="1.25" stroke-linecap="round"/>
           </svg>
         </div>
         <div>
