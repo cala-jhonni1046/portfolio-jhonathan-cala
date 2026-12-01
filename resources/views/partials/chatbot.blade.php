@@ -1,7 +1,7 @@
 <!-- ============================================
      WIDGET FLOTANTE: CHATBOT CON GOOGLE GEMINI (TEXTO + VOZ)
      ============================================ -->
-<div class="chatbot" id="chatbot" data-endpoint="{{ route('chatbot.message') }}" data-csrf="{{ csrf_token() }}">
+<div class="chatbot" id="chatbot" data-endpoint="{{ route('chatbot.message', [], false) }}" data-csrf="{{ csrf_token() }}">
   <!-- Botón flotante para abrir/cerrar el asistente -->
   <button type="button" class="chatbot__toggle" id="chatbot-toggle" aria-label="Abrir asistente virtual con IA" aria-expanded="false" aria-controls="chatbot-window">
     <span class="chatbot__toggle-pulse" aria-hidden="true"></span>
