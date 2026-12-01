@@ -461,6 +461,84 @@ h1, h2, h3, h4, h5, h6 {
   gap: 16px;
   margin-bottom: 32px;
   flex-wrap: wrap;
+  align-items: center;
+}
+
+/* Desplegable de descarga de CV (Español / Inglés) */
+.cv-dropdown {
+  position: relative;
+}
+
+.cv-dropdown__trigger {
+  list-style: none;
+  user-select: none;
+}
+
+.cv-dropdown__trigger::-webkit-details-marker {
+  display: none;
+}
+
+.cv-dropdown__chevron {
+  transition: transform var(--transition-fast);
+}
+
+.cv-dropdown[open] .cv-dropdown__chevron {
+  transform: rotate(180deg);
+}
+
+.cv-dropdown[open] .cv-dropdown__trigger {
+  border-color: var(--color-accent);
+  background: rgba(56, 189, 248, 0.1);
+}
+
+.cv-dropdown__menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 210px;
+  background: rgba(15, 23, 42, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 40;
+}
+
+.cv-dropdown__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.cv-dropdown__item:hover,
+.cv-dropdown__item:focus-visible {
+  background: rgba(56, 189, 248, 0.12);
+  color: var(--color-text-primary);
+}
+
+.cv-dropdown__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  background: rgba(56, 189, 248, 0.15);
+  color: var(--color-accent);
 }
 
 /* Iconos de redes sociales */
@@ -1457,6 +1535,11 @@ a.contact__value:hover {
   .hero__actions {
     flex-direction: column; /* Botones apilados */
     align-items: center;
+  }
+
+  .cv-dropdown__menu {
+    left: 50%;
+    transform: translateX(-50%);
   }
 
   .skills__grid {

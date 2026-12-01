@@ -58,6 +58,31 @@
   }
 
   /* =============================================
+     DESPLEGABLE DE DESCARGA DE CV
+     Cierra el menú al hacer clic fuera, elegir un PDF o pulsar Escape.
+     ============================================= */
+  const cvDropdown = document.getElementById('cv-dropdown');
+  if (cvDropdown) {
+    document.addEventListener('click', (e) => {
+      if (cvDropdown.open && !cvDropdown.contains(e.target)) {
+        cvDropdown.removeAttribute('open');
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && cvDropdown.open) {
+        cvDropdown.removeAttribute('open');
+      }
+    });
+
+    cvDropdown.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        cvDropdown.removeAttribute('open');
+      });
+    });
+  }
+
+  /* =============================================
      SCROLL SUAVE ENTRE SECCIONES
      Respeta la altura del header fijo y la
      preferencia de movimiento reducido.

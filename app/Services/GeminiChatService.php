@@ -133,6 +133,10 @@ class GeminiChatService
             return '¡Hola! Soy el asistente virtual de Jonatan Cala, Desarrollador Full Stack en Mendoza, Argentina. Puedo contarte qué sabe hacer, sus proyectos destacados, las tecnologías que domina, su experiencia laboral o cómo contactarlo. ¿Qué te gustaría saber?';
         }
 
+        if (preg_match('/(cv|curriculum|currículum|hoja de vida|resume|descargar)/u', $q)) {
+            return 'Podés descargar el currículum de Jonatan Cala en formato PDF (en Español o en Inglés) desde el botón "Descargar CV" en la sección de inicio (arriba de todo en esta página).';
+        }
+
         if (preg_match('/(contacto|contactar|correo|email|mail|telefono|teléfono|whatsapp|linkedin|github|ubicacion|ubicación|donde vive|mendoza)/u', $q)) {
             return 'Podés contactar a Jonatan Cala por correo a calajhonni@gmail.com, por teléfono al +54 2612136410 o directamente desde el formulario de contacto al final de esta página. También podés visitar su GitHub (cala-jhonni1046) y su LinkedIn. Reside en la Ciudad de Mendoza, Argentina.';
         }
@@ -214,7 +218,8 @@ INFORMACIÓN REAL DEL PORTAFOLIO DE JONATAN CALA:
    - Especialización Backend — Udemy / Cursos (2024 - 2026).
    - Desarrollo Web Full Stack — Hospital Universitario Cuyo (2024 - 2025).
 
-7. Datos de Contacto:
+7. Datos de Contacto y CV:
+   - Currículum (CV): El visitante puede descargar el CV de Jonatan en Español o en Inglés (formato PDF) desde el botón "Descargar CV" ubicado en la sección inicial (inicio/hero) de esta página.
    - Correo electrónico: calajhonni@gmail.com
    - Teléfono: +54 2612136410
    - Ubicación: Ciudad de Mendoza, Argentina.
