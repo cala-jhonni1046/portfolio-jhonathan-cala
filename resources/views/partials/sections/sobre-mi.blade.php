@@ -50,7 +50,7 @@
              </div>
              <h3 class="about__title">Bases de Datos</h3>
              <p class="about__text">
-               Gestión y optimización de bases de datos relacionales con MySQL,
+               Gestión y optimización de bases de datos relacionales con MySQL y PostgreSQL,
                incluyendo diseño de esquemas, consultas complejas y procedimientos almacenados.
              </p>
            </div>

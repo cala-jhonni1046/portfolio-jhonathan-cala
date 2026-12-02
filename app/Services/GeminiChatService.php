@@ -153,8 +153,8 @@ class GeminiChatService
             return 'Jonatan estudia la Licenciatura en Desarrollo de Software en la Universidad Tecnológica Cuyo (2023 - 2026), además de contar con una Especialización Backend (2024 - 2026) y formación en Desarrollo Web Full Stack en el Hospital Universitario Cuyo (2024 - 2025).';
         }
 
-        if (preg_match('/(tecnologia|tecnologías|habilidad|stack|lenguaje|java|spring|laravel|php|python|mysql|docker|django|tryton|html|javascript)/u', $q)) {
-            return 'El stack tecnológico de Jonatan incluye: HTML5, Java con Spring Boot, JavaScript, Python, Django, Tryton, PHP con Laravel, bases de datos MySQL, Angular, Docker, Git y Linux.';
+        if (preg_match('/(tecnologia|tecnologías|habilidad|stack|lenguaje|java|spring|laravel|php|python|mysql|postgres|postgresql|docker|django|tryton|html|javascript)/u', $q)) {
+            return 'El stack tecnológico de Jonatan incluye: HTML5, Java con Spring Boot, JavaScript, Python, Django, Tryton, PHP con Laravel, bases de datos MySQL y PostgreSQL, Angular, Docker, Git y Linux.';
         }
 
         return 'Jonatan Cala es Desarrollador Full Stack especializado en crear aplicaciones web completas, APIs RESTful con Java y Spring Boot, sistemas web con PHP y Laravel, automatizaciones e inteligencia artificial con Python, frontends con Angular/HTML/JS y bases de datos MySQL. Además ha desarrollado proyectos con Blockchain, sistemas clínicos y asistentes con IA. ¿Te gustaría conocer más sobre sus proyectos, su experiencia o cómo contactarlo?';
@@ -195,6 +195,7 @@ INFORMACIÓN REAL DEL PORTAFOLIO DE JONATAN CALA:
    - Git (88%)
    - Laravel (85%)
    - MySQL (85%)
+   - PostgreSQL (80%)
    - PHP (80%)
    - Docker (80%)
    - Linux (80%)

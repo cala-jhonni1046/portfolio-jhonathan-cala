@@ -116,6 +116,30 @@
              </div>
            </div>
 
+           <!-- Habilidad: PostgreSQL -->
+           <div class="skill-card reveal card-spotlight">
+             <div class="skill-card__icon skill-card__icon--postgres">
+               <svg width="40" height="40" viewBox="0 0 64 64" fill="none" role="img" aria-label="PostgreSQL">
+                 <!-- Orejas laterales -->
+                 <path d="M23 15C11 13.5 5 22.5 6.8 35C8.2 44 14.8 47.5 21.5 43.8C23.5 42.6 24.5 39 24.5 34L23 15Z" fill="#336791" stroke="#cbd5e1" stroke-width="2" stroke-linejoin="round"/>
+                 <path d="M41 15C53 13.5 59 22.5 57.2 35C55.8 44 49.2 47.5 42.5 43.8C40.5 42.6 39.5 39 39.5 34L41 15Z" fill="#336791" stroke="#cbd5e1" stroke-width="2" stroke-linejoin="round"/>
+                 <!-- Cabeza y trompa de PostgreSQL -->
+                 <path d="M20 22.5C20 11.5 44 11.5 44 22.5C44 30.2 41.2 36 38.2 39.8V50.8C38.2 56.2 33.8 59 29.6 59C25.6 59 23 56.2 23 52.8C23 50.4 24.8 48.8 26.8 48.8C28.6 48.8 29.8 50 29.8 51.5C29.8 52.6 29.1 53.3 28.3 53.5C29.1 54.3 31 54.2 31.8 52.7C32.3 51.8 32.4 50.3 32.4 48.4V39C25.2 38 20 31.2 20 22.5Z" fill="#3b77a8" stroke="#e2e8f0" stroke-width="2" stroke-linejoin="round"/>
+                 <!-- Colmillo blanco característico -->
+                 <path d="M37.5 39.2C41.5 41.2 45.6 40.8 47.8 38.2C45.8 43.4 40.6 44.8 36.6 42.5L37.5 39.2Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.2" stroke-linejoin="round"/>
+                 <!-- Ojos -->
+                 <ellipse cx="26.8" cy="25.5" rx="2" ry="2.4" fill="#ffffff"/>
+                 <circle cx="27.2" cy="25.7" r="1.1" fill="#0f172a"/>
+                 <ellipse cx="37.6" cy="25.5" rx="2" ry="2.4" fill="#ffffff"/>
+                 <circle cx="37.2" cy="25.7" r="1.1" fill="#0f172a"/>
+               </svg>
+             </div>
+             <h3 class="skill-card__name">PostgreSQL</h3>
+             <div class="skill-card__bar">
+               <div class="skill-card__fill" style="width: 80%" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+             </div>
+           </div>
+
            <!-- Habilidad: Git -->
            <div class="skill-card reveal card-spotlight">
              <div class="skill-card__icon skill-card__icon--git">

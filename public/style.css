@@ -744,6 +744,7 @@ h1, h2, h3, h4, h5, h6 {
 .skill-card__icon--html { color: #e34f26; }    /* Naranja HTML5 */
 .skill-card__icon--docker { color: #2496ed; }   /* Azul Docker */
 .skill-card__icon--mysql { color: #00758f; }    /* Azul oficial MySQL */
+.skill-card__icon--postgres { color: #4f86c6; } /* Azul oficial PostgreSQL */
 .skill-card__icon--git { color: #f05032; }      /* Naranja Git */
 .skill-card__icon--linux { color: #fcc624; }    /* Amarillo Linux */
 .skill-card__icon--js { color: #f7df1e; }       /* Amarillo JavaScript */
