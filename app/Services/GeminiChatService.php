@@ -137,8 +137,8 @@ class GeminiChatService
             return 'Podés descargar el currículum de Jonatan Cala en formato PDF (en Español o en Inglés) desde el botón "Descargar CV" en la sección de inicio (arriba de todo en esta página).';
         }
 
-        if (preg_match('/(contacto|contactar|correo|email|mail|telefono|teléfono|whatsapp|linkedin|github|ubicacion|ubicación|donde vive|mendoza)/u', $q)) {
-            return 'Podés contactar a Jonatan Cala por correo a calajhonni@gmail.com, por teléfono al +54 2612136410 o directamente desde el formulario de contacto al final de esta página. También podés visitar su GitHub (cala-jhonni1046) y su LinkedIn. Reside en la Ciudad de Mendoza, Argentina.';
+        if (preg_match('/(contacto|contactar|correo|email|mail|telefono|teléfono|whatsapp|wsp|rapido|rápido|linkedin|github|ubicacion|ubicación|donde vive|mendoza)/u', $q)) {
+            return 'Para comunicarte rápido con Jonatan Cala podés escribirle directo por WhatsApp al +54 9 261 213-6410 (desde el ícono de WhatsApp arriba o en la sección Contacto), enviarle un correo a calajhonni@gmail.com o usar el formulario al final de la página. Reside en la Ciudad de Mendoza, Argentina.';
         }
 
         if (preg_match('/(proyecto|trabajos|portafolio|veterinaria|agenda|cirugia|cirugía|startmed|medicamento|trazabilidad|blockchain|angular|asistente|automatizacion|automatización)/u', $q)) {
@@ -221,7 +221,7 @@ INFORMACIÓN REAL DEL PORTAFOLIO DE JONATAN CALA:
 7. Datos de Contacto y CV:
    - Currículum (CV): El visitante puede descargar el CV de Jonatan en Español o en Inglés (formato PDF) desde el botón "Descargar CV" ubicado en la sección inicial (inicio/hero) de esta página.
    - Correo electrónico: calajhonni@gmail.com
-   - Teléfono: +54 2612136410
+   - WhatsApp directo (respuesta rápida) y Teléfono: +54 9 261 213-6410 (https://wa.me/5492612136410) — disponible con botón directo en el inicio, contacto y pie de página.
    - Ubicación: Ciudad de Mendoza, Argentina.
    - GitHub: https://github.com/cala-jhonni1046
    - LinkedIn: https://www.linkedin.com/in/jhonni-cala-196730308
