@@ -205,7 +205,7 @@ INFORMACIÓN REAL DEL PORTAFOLIO DE JONATAN CALA:
 
 4. Proyectos / Trabajos Destacados:
    - Sistema para una Veterinaria: Sistema de gestión para clínicas veterinarias desarrollado con Java, Spring Boot y base de datos SQL para administrar pacientes, citas e historial clínico. Repositorio: https://github.com/ahumadamob/2026_Progra_3_3.git
-   - Agenda Pre-cirugía (StartMed): Proyecto colaborativo desarrollado durante un hackathon orientado a optimizar la gestión de cirugías, pacientes y quirófanos mediante una aplicación web Full Stack con PHP, Laravel y ORM. Demo: https://startmed.onrender.com
+   - Agenda Pre-cirugía (StartMed): Proyecto colaborativo desarrollado durante un hackathon orientado a optimizar la gestión de cirugías, pacientes y quirófanos mediante una aplicación web Full Stack con PHP, Laravel y ORM. Enlaces y demo: https://leandrolicata.github.io/startmed-enlaces/
    - Sistema de Trazabilidad de Medicamentos: Sistema de trazabilidad farmacéutica con tecnología blockchain para el control de la cadena de suministro, seguimiento de lotes y validación de autenticidad, con backend en Java y Spring Boot y frontend desarrollado en Angular. Repositorio: https://github.com/cala-jhonni1046/trazabilidad-medicamentos-blockchain-backend-v2
    - Asistente Personal con IA / Automatización con Python: Proyecto de automatización con Python y asistente personal inteligente para optimizar tareas repetitivas, ejecutar flujos automatizados y procesar consultas mediante integración con APIs de inteligencia artificial. Repositorio: https://github.com/cala-jhonni1046/automatizaci-n-con-Python.git
 
