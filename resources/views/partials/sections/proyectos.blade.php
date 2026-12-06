@@ -42,7 +42,7 @@
            <!-- Proyecto 2: Agenda Pre-cirugía -->
            <article class="project-card reveal card-spotlight">
              <div class="project-card__image">
-               <a href="https://leandrolicata.github.io/startmed-enlaces/" class="project-card__link" target="_blank" rel="noopener noreferrer" aria-label="Ver proyecto Agenda Pre-cirugía">
+               <a href="https://leandrolicata.github.io/" class="project-card__link" target="_blank" rel="noopener noreferrer" aria-label="Ver proyecto Agenda Pre-cirugía">
                  <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=800&q=80" alt="Quirófano y entorno médico para la agenda pre-cirugía" loading="lazy" width="600" height="400">
                  <div class="project-card__overlay">
                    <span class="btn btn--small btn--primary">Ver proyecto</span>
